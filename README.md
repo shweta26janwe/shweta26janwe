@@ -1,4 +1,4 @@
-# Hi, I'm Shweta! 👋
+# Hi, I'm Shweta! 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&width=650&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Exploring+Data+and+Building+Insights" alt="Typing SVG" />
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 🛠️ Skills & Technologies
+##  Skills & Technologies
 
 **Programming Languages**
 - Python
@@ -44,7 +44,7 @@
 
 ---
 
-## 📂 Projects
+##  Projects
 
 ### 1. Power BI Dashboard
 A Power BI project focused on analyzing revenue, sales, profit, customers, products, and market performance.
@@ -72,21 +72,15 @@ Python practice programs and examples covering programming fundamentals and obje
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shweta26janwe&layout=compact&theme=tokyonight" height="165" />
 </p>
 
-## 🔥 Contribution Streak
+##  Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shweta26janwe&theme=tokyonight" />
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shweta26janwe&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
 ---
 
-## 📌 Currently Working On
+##  Currently Working On
 
 - Improving my Python and SQL skills.
 - Learning Machine Learning algorithms.
@@ -95,7 +89,7 @@ Python practice programs and examples covering programming fundamentals and obje
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 - GitHub: [shweta26janwe](https://github.com/shweta26janwe)
 
@@ -107,10 +101,5 @@ Python practice programs and examples covering programming fundamentals and obje
 
 - **SQL Projects:** SQL queries, data analysis and database practice.
 
-### 📫 Connect With Me
-
-- GitHub: [shweta26janwe](https://github.com/shweta26janwe)
-
----
 
 Thanks for visiting my profile!
